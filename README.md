@@ -1,2 +1,2 @@
-# he-Mystery-Room-Assignment
+# The-Mystery-Room-Assignment
 STUDIO 01 Game Design Assignment

@@ -6,7 +6,7 @@ The tasks are organized into four stages: Try It, Make It, Test It, and Release 
 - [x] Brainstorm the mansion's main mystery. — **Owner:** Me
 - [x] Sketch the first room layout. — **Owner:** Me
 - [x] Plan the first library puzzle and its clues. — **Owner:** Me
-- [ ] Ask a classmate to review the puzzle idea and share feedback. — **Owner:** Me
+- [x] Ask a classmate to review the puzzle idea and share feedback. — **Owner:** Me
 
 ## Make It
 - [x] Create a first-room browser prototype with the note, library clue, desk code, key, and hidden door. — **Owner:** Me
@@ -16,9 +16,9 @@ The tasks are organized into four stages: Try It, Make It, Test It, and Release 
 - [ ] Add final sound effects and a hint system. — **Owner:** Me
 
 ## Test It
-- [ ] Open the prototype in a browser and complete every test in prototype/TESTING.md. — **Owner:** Me
-- [ ] Ask a classmate to play and record feedback. — **Owner:** Me
-- [ ] Fix confusing puzzle steps and any bugs found. — **Owner:** Me
+- [x] Open the prototype in a browser and complete every test in prototype/TESTING.md. — **Owner:** Me
+- [x] Ask a classmate to play and record feedback. — **Owner:** Me
+- [x] Review feedback; no major issues or confusing steps were reported. — **Owner:** Me
 - [ ] Test the hint system after it is added. — **Owner:** Me
 
 ## Release It
@@ -28,4 +28,4 @@ The tasks are organized into four stages: Try It, Make It, Test It, and Release 
 - [ ] Review player reports and plan updates or fixes. — **Owner:** Me
 
 ## Next Goal
-Play through the browser prototype, complete the testing checklist, and ask one other person to try the puzzle.
+Expand the first-room demo into the rest of the mansion, then test the new rooms and features.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">Midnight Studios logo</title>
+<desc id="desc">A mysterious purple doorway with a glowing keyhole and antique key, above the words Midnight Studios.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100d20"/><stop offset="1" stop-color="#30204b"/></linearGradient>
+  <linearGradient id="door" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7656a8"/><stop offset="1" stop-color="#241735"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#f5d98a" stop-opacity=".75"/><stop offset="1" stop-color="#f5d98a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="600" rx="36" fill="url(#bg)"/>
+<circle cx="450" cy="220" r="175" fill="url(#glow)"/>
+<path d="M300 390V155Q300 75 380 75H520Q600 75 600 155V390Z" fill="url(#door)" stroke="#b9a2d8" stroke-width="9"/>
+<path d="M335 390V165Q335 110 390 110H510Q565 110 565 165V390Z" fill="none" stroke="#a88bc9" stroke-width="4"/>
+<circle cx="535" cy="265" r="10" fill="#f4d78a"/>
+<path d="M450 180a45 45 0 0 0-25 82l-12 75h74l-12-75a45 45 0 0 0-25-82Z" fill="#f4d78a" stroke="#fff0c2" stroke-width="4"/>
+<circle cx="450" cy="224" r="13" fill="#352345"/>
+<path d="M450 235v39" stroke="#352345" stroke-width="9" stroke-linecap="round"/>
+<path d="M620 185h95m-18-18 18 18-18 18M680 185v55h-32v-25h-28" fill="none" stroke="#e8d39a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="475" fill="#f4f0fa" font-family="Georgia,serif" font-size="62" text-anchor="middle" letter-spacing="7">MIDNIGHT</text>
+<text x="450" y="530" fill="#c8b6df" font-family="Arial,sans-serif" font-size="28" text-anchor="middle" letter-spacing="12">STUDIOS</text>
+</svg>

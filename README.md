@@ -31,7 +31,7 @@ The Mystery Room is a mystery and puzzle escape-room game for PC. The player wak
 
 ## Original Project
 
-The original working repository, which also contains the playable first-room browser prototype, is [The-Mystery-Room](https://github.com/amiramendoza2009-create/The-Mystery-Room).
+Both playable versions are included here: [first-room prototype](prototype/) and [expanded demo](expanded-demo/). Download this repository and open either index.html in your browser.
 
 ## Current submission — STUDIO 02–04
 
@@ -40,7 +40,7 @@ The original working repository, which also contains the playable first-room bro
 - [STUDIO 04 — Final six-slide pitch](04-pitch/README.md) · [PowerPoint with two embedded videos](04-pitch/The_Mystery_Room_STUDIO04_Final_Pitch.pptx) · [Three-minute script](04-pitch/speaking-script.md)
 - [Cross-assignment rubric and verification](RUBRIC-AUDIT.md)
 
-The same mansion, characters, audience, puzzle loop, title, studio identity and slogan were preserved. The original game repository's first-room prototype remains intact; its expanded playable demo is a separate optional prototype, not the finished commercial product. The exported video label truthfully describes actual prototype footage. All three new stages have prepared evidence; actual STUDIO 02 classmate review and final in-person presentation/Canvas submission remain student-dependent. New art, price, release assumptions, and pitch are assistant-created under delegated creative freedom.
+The same mansion, characters, audience, puzzle loop, title, studio identity and slogan were preserved. The first-room prototype remains intact; the expanded playable demo is included as an optional prototype, not the finished commercial product. The exported video label truthfully describes actual prototype footage. All three new stages have prepared evidence; actual STUDIO 02 classmate review and final in-person presentation/Canvas submission remain student-dependent. New art, price, release assumptions, and pitch are assistant-created under delegated creative freedom.
 
 ## Enhanced submission evidence
 - [Visual store concept](02-art-and-video/store-concept.html)
@@ -50,3 +50,8 @@ Download the repository to render the HTML pages in a browser. Existing planning
 
 ## Final handoff
 [Final submission checklist](FINAL-SUBMISSION.md) · [Credited game footage references](02-art-and-video/footage-references.md)
+
+## Play the game
+- [Expanded four-room demo](expanded-demo/index.html)
+- [Original first-room prototype](prototype/index.html)
+Download or clone this repository and open the HTML file locally. No separate repository is necessary.

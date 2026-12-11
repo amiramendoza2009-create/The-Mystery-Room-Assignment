@@ -47,3 +47,6 @@ The same mansion, characters, audience, puzzle loop, title, studio identity and 
 - [All nine art assets and concept-screen showcase](02-art-and-video/asset-showcase.html)
 - [Interactive financial dashboard](03-business-and-release/financial-dashboard.html)
 Download the repository to render the HTML pages in a browser. Existing planning and original deliverables are preserved.
+
+## Final handoff
+[Final submission checklist](FINAL-SUBMISSION.md) · [Credited game footage references](02-art-and-video/footage-references.md)

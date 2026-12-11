@@ -1,5 +1,5 @@
 # STUDIO 01–04 — rubric evidence audit
-December 11, 2026. Same project and assignment repo; original STUDIO 01 unchanged. Rubric framework from recovered [STUDIO master project guide](https://docs.google.com/document/d/1pE4KqikZHa1kdFl0w8_j2YweT9tkHTsn5G_rXY65WD0/edit). Current Canvas grades and separate STUDIO 03 point-by-point rubric were not accessible; no score guarantee.
+December 11, 2026. Same project and assignment repo; original STUDIO 01 unchanged. Rubric framework from recovered previously supplied STUDIO master project guide. Current Canvas grades and separate STUDIO 03 point-by-point rubric were not accessible; no score guarantee.
 
 ## STUDIO 01 — existing evidence (five categories)
 | Requirement | Evidence / caveat |

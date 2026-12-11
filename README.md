@@ -41,3 +41,9 @@ The original working repository, which also contains the playable first-room bro
 - [Cross-assignment rubric and verification](RUBRIC-AUDIT.md)
 
 The same mansion, characters, audience, puzzle loop, title, studio identity and slogan were preserved. The original game repository's first-room prototype remains intact; its expanded playable demo is a separate optional prototype, not the finished commercial product. The exported video label truthfully describes actual prototype footage. All three new stages have prepared evidence; actual STUDIO 02 classmate review and final in-person presentation/Canvas submission remain student-dependent. New art, price, release assumptions, and pitch are assistant-created under delegated creative freedom.
+
+## Enhanced submission evidence
+- [Visual store concept](02-art-and-video/store-concept.html)
+- [All nine art assets and concept-screen showcase](02-art-and-video/asset-showcase.html)
+- [Interactive financial dashboard](03-business-and-release/financial-dashboard.html)
+Download the repository to render the HTML pages in a browser. Existing planning and original deliverables are preserved.

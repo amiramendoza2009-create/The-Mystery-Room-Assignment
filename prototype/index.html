@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mystery Room — First Room Prototype</title>
+<style>
+:root{--ink:#292331;--paper:#f4efe5;--purple:#5d4b69;--muted:#b9aeb7;--gold:#d7bd83}
+*{box-sizing:border-box}body{margin:0;background:#211b29;color:var(--paper);font:16px/1.5 Georgia,serif}
+header{padding:22px 5vw;border-bottom:1px solid #655477;display:flex;justify-content:space-between;gap:16px;align-items:center}header strong{font:700 13px Arial,sans-serif;letter-spacing:3px;color:#d8c3f1}
+main{max-width:1000px;margin:34px auto;padding:0 20px}.eyebrow{font:700 12px Arial,sans-serif;letter-spacing:2px;color:#c5b2d4}
+h1{font-size:clamp(32px,5vw,48px);margin:5px 0 8px}p{max-width:68ch}.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:24px}
+.panel{background:#f4efe5;color:var(--ink);border:3px solid #9c82bd;padding:20px;border-radius:5px}
+.scene{min-height:280px;background:#d8d0d0;color:var(--ink);border:2px solid var(--ink);padding:22px;position:relative;overflow:hidden}
+.door{width:160px;height:220px;margin:15px auto 0;background:#54445f;border:6px solid #292331;border-radius:65px 65px 0 0;position:relative;box-shadow:inset 0 0 0 8px #8c7898}
+.door:after{content:"";position:absolute;right:18px;top:112px;width:10px;height:10px;background:var(--gold);border-radius:50%}
+.note{position:absolute;right:12%;bottom:24px;background:#f8f1dc;border:1px solid #54445f;padding:9px 13px;transform:rotate(-4deg);font:12px Arial,sans-serif}
+.books{display:flex;gap:5px;justify-content:center;margin:18px auto}.books span{height:90px;width:22px;background:#98745d;border:2px solid #292331}.books span:nth-child(2){height:100px;background:#71617e}.books span:nth-child(3){height:82px;background:#b28d69}
+.desk{width:190px;height:70px;margin:10px auto;background:#987354;border:3px solid #292331;position:relative}.desk:after{content:"";position:absolute;left:80px;top:22px;width:20px;height:18px;border:2px solid #292331}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}button{background:#594666;color:white;border:2px solid #35283f;padding:10px 14px;font:700 14px Arial,sans-serif;cursor:pointer}button:hover{background:#755c86}button:focus-visible,input:focus-visible{outline:3px solid #c69d4b;outline-offset:3px}
+button:disabled{opacity:.45;cursor:not-allowed}.side h2{margin-top:0}.side ul{padding-left:20px}.status{background:#e8dfd1;padding:12px;border-left:4px solid #806b98;min-height:72px}.inventory{font:13px Arial,sans-serif;letter-spacing:.5px;color:#5d4b69}
+input{padding:10px;width:130px;border:2px solid #76647a;font:16px Arial,sans-serif}footer{margin:25px 0;color:#c5b8cc;font:12px Arial,sans-serif}
+@media(max-width:700px){.layout{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><strong>MIDNIGHT STUDIOS</strong><span class="eyebrow">EVERY ROOM HIDES A SECRET.</span></header>
+<main>
+<div class="eyebrow">PLAYABLE CONCEPT • FIRST ROOM</div>
+<h1>The Mystery Room</h1>
+<p>You wake up inside an abandoned mansion. Read the note, search the library for a clue, and find a way to open the hidden door.</p>
+<div class="layout">
+<section class="panel">
+<div class="scene" id="scene" aria-label="Illustration of the current room">
+<div class="eyebrow" style="color:#5d4b69" id="sceneLabel">THE BEDROOM</div>
+<div class="door"></div><div class="note">Find the clues.<br>They show the way out.</div>
+</div>
+<div class="actions" id="actions">
+<button id="readNote">Read the note</button>
+<button id="goLibrary">Enter the library</button>
+</div>
+</section>
+<aside class="panel side">
+<h2 id="chapter">A strange beginning</h2>
+<p id="story">The room is quiet. A note beside the door is the only thing that seems out of place.</p>
+<div class="status" id="feedback" role="status" aria-live="polite">Tip: Look closely at objects. They may contain useful information.</div>
+<h3>Inventory</h3><p class="inventory" id="inventory">EMPTY</p>
+<h3>Progress</h3><p id="progress">0 of 3 discoveries</p>
+</aside>
+</div>
+<footer>Prototype 01 • A short demonstration of the opening puzzle sequence. Refresh the page to restart.</footer>
+</main>
+<script>
+const state={note:false,code:false,key:false,door:false,room:"bedroom"};
+const $=id=>document.getElementById(id);
+function update(){const items=[];if(state.note)items.push("NOTE");if(state.code)items.push("NUMBER CLUE: 0412");if(state.key)items.push("BRASS KEY");$("inventory").textContent=items.join(" • ")||"EMPTY";$("progress").textContent=[state.note,state.code,state.door].filter(Boolean).length+" of 3 discoveries";$("goLibrary").disabled=!state.note&&state.room==="bedroom";}
+function message(title,story,feedback){$("chapter").textContent=title;$("story").textContent=story;$("feedback").textContent=feedback;}
+function bedroom(){state.room="bedroom";$("sceneLabel").textContent="THE BEDROOM";$("scene").innerHTML='<div class="eyebrow" style="color:#5d4b69">THE BEDROOM</div><div class="door"></div><div class="note">Find the clues.<br>They show the way out.</div>';$("actions").innerHTML='<button id="readNote">Read the note</button><button id="goLibrary">Enter the library</button>';$("readNote").onclick=()=>{state.note=true;message("A message from someone","The note reads: “The library remembers what the rest of the house has forgotten. Match the mark, and the desk will open.”","You found your first clue. The library door is now unlocked.");update();$("goLibrary").disabled=false;};$("goLibrary").onclick=library;update();$("goLibrary").disabled=!state.note;}
+function library(){if(!state.note){message("The door is locked","You should read the note before exploring.","The note may explain where to look next.");return;}state.room="library";$("sceneLabel").textContent="THE LIBRARY";$("scene").innerHTML='<div class="eyebrow" style="color:#5d4b69">THE LIBRARY</div><div class="books"><span></span><span></span><span></span><span></span><span></span></div><div style="text-align:center;font-weight:bold">◇  MATCH THE SYMBOL  ◇</div><div class="desk"></div>';$("actions").innerHTML='<button id="inspectBook">Inspect the marked book</button><button id="tryDesk">Try the desk lock</button><button id="back">Back to bedroom</button>';$("inspectBook").onclick=()=>{state.code=true;message("A number in the book","The book has the same diamond symbol as the painting. Inside, you find the number 0412.","Remember 0412. Try it on the desk lock.");update();};$("tryDesk").onclick=desk;$("back").onclick=bedroom;message("The old library","Dusty shelves line the walls. A marked book sits near a locked desk.","Find a clue before trying to open the desk.");}
+function desk(){if(!state.code){message("The desk is still locked","The lock needs a four-digit number.","Look for a number connected to the matching symbol.");return;}$("scene").innerHTML='<div class="eyebrow" style="color:#5d4b69">LOCKED DESK</div><div class="desk" style="margin:55px auto"></div><p style="text-align:center">Enter the four-digit clue from the book.</p>';$("actions").innerHTML='<label for="code">Desk code:</label><input id="code" inputmode="numeric" maxlength="4" placeholder="4 digits"><button id="unlock">Unlock desk</button><button id="back">Back</button>';$("unlock").onclick=()=>{if($("code").value==="0412"){state.key=true;message("The desk opens!","Inside the drawer is a small brass key. It looks old, but it may fit the hidden door.","Correct code. You found the brass key.");update();$("actions").innerHTML='<button id="hiddenDoor">Go to the hidden door</button><button id="back">Explore library</button>';$("hiddenDoor").onclick=hiddenDoor;$("back").onclick=library;}else message("That code did not work","The desk stays locked. Check the number in the marked book again.","Try the four digits shown in the book.");};$("back").onclick=library;}
+function hiddenDoor(){if(!state.key)return;state.room="door";$("sceneLabel").textContent="THE HIDDEN DOOR";$("scene").innerHTML='<div class="eyebrow" style="color:#5d4b69">A DOOR BEHIND THE BOOKCASE</div><div class="door" style="height:220px;border-radius:55px 55px 0 0"></div><p style="text-align:center">A small brass keyhole sits under the handle.</p>';$("actions").innerHTML='<button id="useKey">Use the brass key</button><button id="back">Return to library</button>';$("useKey").onclick=()=>{state.door=true;message("A new room is revealed","The lock clicks. The hidden door opens, revealing a staircase and another note. Your next mystery is waiting.","You completed the first-room prototype!");$("actions").innerHTML='<button id="restart">Play again</button>';$("restart").onclick=()=>{state.note=false;state.code=false;state.key=false;state.door=false;bedroom();message("A strange beginning","The room is quiet. A note beside the door is the only thing that seems out of place.","Tip: Look closely at objects. They may contain useful information.");};update();};$("back").onclick=library;}
+bedroom();
+</script>
+</body>
+</html>

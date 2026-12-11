@@ -4,7 +4,7 @@
 **Game:** The Mystery Room  
 **Slogan:** "Every room hides a secret."
 
-This repository contains the STUDIO 01 planning documents for the game design project.
+This repository contains the complete prepared STUDIO 01–04 evidence package for the same game design project. The original STUDIO 01 planning files remain unchanged.
 
 ## Assignment Folder
 
@@ -32,3 +32,12 @@ The Mystery Room is a mystery and puzzle escape-room game for PC. The player wak
 ## Original Project
 
 The original working repository, which also contains the playable first-room browser prototype, is [The-Mystery-Room](https://github.com/amiramendoza2009-create/The-Mystery-Room).
+
+## Current submission — STUDIO 02–04
+
+- [STUDIO 02 — Art, video and store page](02-art-and-video/README.md) · [40-second actual prototype MP4](02-art-and-video/The_Mystery_Room_40s_Trailer.mp4)
+- [STUDIO 03 — Sales and release kit](03-business-and-release/README.md) · [18-second prototype ad](03-business-and-release/ads/The_Mystery_Room_18s_Ad.mp4)
+- [STUDIO 04 — Final six-slide pitch](04-pitch/README.md) · [PowerPoint with two embedded videos](04-pitch/The_Mystery_Room_STUDIO04_Final_Pitch.pptx) · [Three-minute script](04-pitch/speaking-script.md)
+- [Cross-assignment rubric and verification](RUBRIC-AUDIT.md)
+
+The same mansion, characters, audience, puzzle loop, title, studio identity and slogan were preserved. The original game repository's first-room prototype remains intact; its expanded playable demo is a separate optional prototype, not the finished commercial product. The exported video label truthfully describes actual prototype footage. All three new stages have prepared evidence; actual STUDIO 02 classmate review and final in-person presentation/Canvas submission remain student-dependent. New art, price, release assumptions, and pitch are assistant-created under delegated creative freedom.

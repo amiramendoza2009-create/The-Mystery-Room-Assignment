@@ -12,3 +12,5 @@ Rubric: style + 9 images present; 3 labeled screens present; two thumbnails, sto
 - [Interactive mock store layout](store-concept.html)
 - [Complete visual asset showcase](asset-showcase.html)
 Download the repository and open these HTML files locally in a browser to see the rendered layout. Existing SVG artwork is reused, not replaced. Actual STUDIO 02 classmate review remains pending.
+
+[Credited third-party footage references](footage-references.md) — reference only; existing prototype video unchanged.

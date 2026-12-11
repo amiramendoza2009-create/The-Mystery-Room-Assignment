@@ -12,7 +12,7 @@
 - [STUDIO 04 final pitch](04-pitch/The_Mystery_Room_STUDIO04_Final_Pitch.pptx)
 - [Three-minute script](04-pitch/speaking-script.md)
 - [Rubric audit](RUBRIC-AUDIT.md)
-- [Playable prototype source](https://github.com/amiramendoza2009-create/The-Mystery-Room/tree/main/expanded-demo)
+- [Playable prototype source](expanded-demo/)
 
 ## Student-only checks
 - [ ] Classmate watches current trailer and reads store page; record actual feedback in peer-review.md.

@@ -11,4 +11,4 @@ You awaken in an abandoned mansion with no memory of how you arrived. Follow a m
 
 [Menu](screens/01-menu.svg) · [Library](screens/02-normal-play.svg) · [Hidden door](screens/03-tense-moment.svg)
 
-[Actual prototype source](https://github.com/amiramendoza2009-create/The-Mystery-Room/tree/main/expanded-demo) · [40-second prototype trailer](The_Mystery_Room_40s_Trailer.mp4) · [Video references](video-plan.md). Third-party game trailers are research only. No real store or release claims.
+[Actual prototype source](../expanded-demo/) · [40-second prototype trailer](The_Mystery_Room_40s_Trailer.mp4) · [Video references](video-plan.md). Third-party game trailers are research only. No real store or release claims.

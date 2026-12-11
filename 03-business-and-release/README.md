@@ -1,0 +1,4 @@
+# STUDIO 03 — Sales and release kit
+[Schedule and three risks](schedule-and-risks.md) · [Budget and pricing](budget-and-pricing.md) · [Budget CSV](budget.csv) · [Pricing CSV](pricing.csv) · [Updated mock store](store-page.md) · [Marketing plan and four ad formats](marketing-plan.md) · [Release kit](release-kit.md) · [Player support](player-support.md) · [Publisher exercise](publisher-review.md)
+
+Fictional total **$28,077.50**, proposed Steam PC price **$7.99**, modeled 30% fee, net **$5.593**, break-even **5,021**, downside **6,007 attempted sales**. All arithmetic recomputed; no actual spending/sales. 17 tasks, 15 base budget rows plus contingency, 2 prices, 2 channels, 9 release actions, 5 FAQs, 3 community rules, 3 accessibility options. Third-party references not our footage. Actual short MP4 must be exported separately; peer feedback and grading not fabricated. Separate current Canvas point breakdown not available; see master guide requirements.
